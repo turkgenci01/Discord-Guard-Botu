@@ -1,0 +1,21 @@
+{
+  "token": "",
+  "clientId": "",
+  "prefix": "z+",
+  "colors": {
+    "success": "#FFFFFF",
+    "error": "#FFFFFF",
+    "warning": "#FFFFFF",
+    "info": "#FFFFFF",
+    "mod": "#FFFFFF"
+  },
+  "emojis": {
+    "success": "✅",
+    "error": "❌",
+    "warning": "⚠️",
+    "info": "ℹ️",
+    "shield": "🛡️",
+    "bell": "🔔",
+    "gear": "⚙️"
+  }
+}

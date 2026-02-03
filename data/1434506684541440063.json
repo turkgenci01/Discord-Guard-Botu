@@ -1,0 +1,40 @@
+{
+  "guildId": "1434506684541440063",
+  "logChannel": null,
+  "modRoles": [],
+  "warnings": {},
+  "kicks": [],
+  "bans": [],
+  "mutes": [],
+  "features": {
+    "autoMute": true,
+    "spamFilter": true,
+    "profanityFilter": true,
+    "adFilter": true,
+    "welcomeMessages": true,
+    "autoRole": false,
+    "dangerousProtection": true
+  },
+  "limits": {
+    "kicksPerHour": 10,
+    "bansPerHour": 5,
+    "mutesPerHour": 15,
+    "massRolePerHour": 5
+  },
+  "actionHistory": {
+    "kicks": [],
+    "bans": [],
+    "mutes": [],
+    "massRoles": []
+  },
+  "autoRole": null,
+  "welcomeChannel": null,
+  "spamTracking": {},
+  "muteRole": null,
+  "levels": {
+    "1000425128817086534": {
+      "xp": 10,
+      "level": 1
+    }
+  }
+}

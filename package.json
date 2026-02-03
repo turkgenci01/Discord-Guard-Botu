@@ -1,0 +1,17 @@
+{
+  "name": "discord-moderation-bot",
+  "version": "1.0.0",
+  "description": "Profesyonel Discord Moderasyon Botu",
+  "main": "index.js",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.14.1",
+    "@discordjs/rest": "^2.2.0",
+    "discord-api-types": "^0.37.67"
+  }
+}
